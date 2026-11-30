@@ -911,5 +911,16 @@
     "cost": 7.57,
     "ohms": 6.0,
     "date": "2026-11-29"
+  },
+  {
+    "kiln_name": "48A (11,520W) Full-Size Studio Kiln — Cone 04 Bisque Firing (1,945°F)",
+    "slug": "48a-11520w-full-size-studio-kiln-cone-04-bisque-firing-1945f-breaker-wire-cost-calculator",
+    "title": "48A (11,520W) Full-Size Studio Kiln — Cone 04 Bisque Firing (1,945°F) Breaker, Wire Size (AWG), Ohm & Firing Cost Calculator (2026)",
+    "description": "Calculate exact NEC 424 breaker & wire gauge (60A / 6 AWG THHN Copper in Conduit (75°C Column — NO 6/2 Romex!) for 48.0A load), Cone 6 firing cost ($9.09 / 56.8 kWh), Kanthal element resistance (5.0 Ω), and 208V derating for 48A (11,520W) Full-Size Studio Kiln — Cone 04 Bisque Firing (1,945°F).",
+    "amps": 48.0,
+    "brk_a": 60,
+    "cost": 9.09,
+    "ohms": 5.0,
+    "date": "2026-11-30"
   }
 ]
