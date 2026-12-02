@@ -955,5 +955,27 @@
     "cost": 9.09,
     "ohms": 5.0,
     "date": "2026-12-01"
+  },
+  {
+    "kiln_name": "Evenheat Kiln 5320 Lt",
+    "slug": "evenheat-kiln-5320-lt-breaker-wire-cost-calculator",
+    "title": "Evenheat Kiln 5320 Lt Breaker, Wire Size (AWG), Ohm & Firing Cost Calculator (2026)",
+    "description": "Calculate exact NEC 424 breaker & wire gauge (60A / 6 AWG THHN Copper in Conduit (75°C Column — NO 6/2 Romex!) for 48.0A load), Cone 6 firing cost ($9.09 / 56.8 kWh), Kanthal element resistance (5.0 Ω), and 208V derating for Evenheat Kiln 5320 Lt.",
+    "amps": 48.0,
+    "brk_a": 60,
+    "cost": 9.09,
+    "ohms": 5.0,
+    "date": "2026-12-02"
+  },
+  {
+    "kiln_name": "48A (11,520W) Full-Size Studio Kiln — Cone 10 High-Fire Reduction/Oxidation (2,345°F)",
+    "slug": "48a-11520w-full-size-studio-kiln-cone-10-high-fire-reductionoxidation-2345f-breaker-wire-cost-calculator",
+    "title": "48A (11,520W) Full-Size Studio Kiln — Cone 10 High-Fire Reduction/Oxidation (2,345°F) Breaker, Wire Size (AWG), Ohm & Firing Cost Calculator (2026)",
+    "description": "Calculate exact NEC 424 breaker & wire gauge (60A / 6 AWG THHN Copper in Conduit (75°C Column — NO 6/2 Romex!) for 48.0A load), Cone 6 firing cost ($9.09 / 56.8 kWh), Kanthal element resistance (5.0 Ω), and 208V derating for 48A (11,520W) Full-Size Studio Kiln — Cone 10 High-Fire Reduction/Oxidation (2,345°F).",
+    "amps": 48.0,
+    "brk_a": 60,
+    "cost": 9.09,
+    "ohms": 5.0,
+    "date": "2026-12-02"
   }
 ]
